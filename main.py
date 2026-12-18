@@ -1,4 +1,4 @@
-"""Cat's Out-of-Office entry, first draft after team review.
+"""Cat's Out-of-Office entry, revised after team review.
 
 Gemini sharpened the draft: the sunbeam trope was common, so the cat
 now answers urgent mail with keyboard gibberish, which only a cat
