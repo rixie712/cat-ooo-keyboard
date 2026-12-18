@@ -14,6 +14,9 @@ LINE = (
 
 
 def main() -> None:
+    # Guard edit in the submit session: the gibberish must stay quoted
+    # and the line must remain a single line inside the cap.
+    assert LINE == LINE.strip() and "'mnhbvgfccvbnm'" in LINE
     assert "\n" not in LINE and len(LINE) <= 280, len(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
